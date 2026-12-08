@@ -1,0 +1,20 @@
+{
+  "name": "checkdmarc",
+  "package": "checkdmarc",
+  "version": "1.0.0",
+  "title": "مكتبة checkdmarc — مكتبة checkdmarc للغة APL للغة APL",
+  "description": "مكتبة checkdmarc للغة APL. كلمات عربية للغة APL تلف حزمة checkdmarc.",
+  "entry": "checkdmarc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "checkdmarc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "checkdmarc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-checkdmarc"
+}
